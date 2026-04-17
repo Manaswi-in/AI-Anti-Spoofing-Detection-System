@@ -1,0 +1,15 @@
+# Virtual environments
+.venv/
+new_venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+
+# ML artifacts
+runs/
+Dataset/
+*.pt
